@@ -6,7 +6,7 @@ Each deity on the wiki's database is stored in an array of JSON objects. Each de
 
 **cover**: A link (string) to a cover image for the deity. This is displayed when pages are listed and at the top of each respective page. The optimal size for the cover image is 400px by 400px, though it can be any size.
 
-**gallery** _(unused)_. This is an array which holds links (strings) to images of the deity in question. These are to be displayed at the bottom of the page.
+**gallery** _(unused)_: This is an array which holds links (strings) to images of the deity in question. These are to be displayed at the bottom of the page.
 
 **headers**: An array of strings, each corresponding to the paragraph headers on each deity's page, listed above their respective descriptions. The position of a header in this array determines which description the header is tied to (i.e. the first header will be placed above the first description paragraph, etc.). An empty string as the header is used to denote the lack of a header (i.e. simply adding space between subsequent paragraphs). The typical ordering for headers is: **General**, **Connection to VTC**, **Attributes**.
 
