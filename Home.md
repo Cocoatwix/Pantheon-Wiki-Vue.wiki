@@ -1,1 +1,1 @@
-Welcome to the Pantheon-Wiki-Vue wiki!
+is where your friends are.
