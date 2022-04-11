@@ -1,4 +1,4 @@
-Each deity on the wiki's database is stored in an array of JSON objects. Each deity is specified with the following properties:
+Each deity on the wiki's database is stored as a JSON object. The collection of all JSON objects is then placed in an array. Each deity is specified with the following properties:
 
 **id**: The unique ID for the deity as a string. IDs start at zero and count up sequentially.
 
